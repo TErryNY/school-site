@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fee Structure | Totally Kids Preparatory School</title>
+    <style>
+      :root { --blue: #4A90E2; --dark: #284d78; --yellow: #FFD23F; }
+      * { box-sizing: border-box; }
+      body {
+        font-family: "Nunito", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        margin: 0; color: var(--dark); background: #f4f8fe; padding: 32px 16px;
+      }
+      .sheet {
+        max-width: 800px; margin: 0 auto; background: #fff; border-radius: 20px;
+        box-shadow: 0 12px 40px rgba(40,77,120,.15); overflow: hidden;
+      }
+      header { background: var(--blue); color: #fff; padding: 32px; }
+      header h1 { margin: 0; font-size: 28px; }
+      header p { margin: 6px 0 0; opacity: .9; }
+      .content { padding: 32px; }
+      h2 { color: var(--blue); border-bottom: 3px solid var(--yellow); padding-bottom: 6px; }
+      table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+      th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #e6eefb; }
+      th { background: #eef5fd; }
+      tfoot td { font-weight: 800; }
+      .note { background: #fff8d9; border-radius: 12px; padding: 16px; margin-top: 20px; font-size: 14px; }
+      .actions { text-align: center; margin: 24px 0 8px; }
+      button { background: var(--blue); color: #fff; border: 0; border-radius: 999px;
+        padding: 12px 24px; font-size: 15px; font-weight: 800; cursor: pointer; }
+      footer { text-align: center; color: #6b83a3; font-size: 13px; padding: 20px; }
+      @media print { body { background: #fff; padding: 0; } .actions { display: none; } .sheet { box-shadow: none; } }
+    </style>
+  </head>
+  <body>
+    <div class="sheet">
+      <header>
+        <h1>Totally Kids Preparatory School</h1>
+        <p>Fee Structure · Ibex Hill, Near American Embassy, Lusaka · +260 777 190 130</p>
+      </header>
+      <div class="content">
+        <h2>Tuition Fees (per term)</h2>
+        <table>
+          <thead>
+            <tr><th>Programme</th><th>Age Group</th><th>Term Fee (ZMW)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Playgroup</td><td>1 – 2 Years</td><td>2,500</td></tr>
+            <tr><td>Nursery</td><td>2 – 3 Years</td><td>3,000</td></tr>
+            <tr><td>Reception</td><td>3 – 4 Years</td><td>3,500</td></tr>
+            <tr><td>Grade R</td><td>4 – 5 Years</td><td>4,000</td></tr>
+          </tbody>
+        </table>
+
+        <h2>One-off &amp; Optional Fees</h2>
+        <table>
+          <tbody>
+            <tr><td>Registration (non-refundable)</td><td>500</td></tr>
+            <tr><td>Development Levy (annual)</td><td>1,000</td></tr>
+            <tr><td>Meals (per term, optional)</td><td>1,200</td></tr>
+            <tr><td>Transport (per term, optional)</td><td>1,500</td></tr>
+          </tbody>
+        </table>
+
+        <div class="note">
+          <strong>Please note:</strong> Fees are payable at the beginning of each term. A 5% sibling
+          discount applies from the second child. Figures are indicative — please contact the office
+          to confirm the current term's fees and available payment plans.
+        </div>
+
+        <div class="actions">
+          <button onclick="window.print()">Print / Save as PDF</button>
+        </div>
+      </div>
+      <footer>School Hours 07:30 – 12:30 · info@totallykids.ac.zm</footer>
+    </div>
+  </body>
+</html>
