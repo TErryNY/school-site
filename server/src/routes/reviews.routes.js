@@ -90,10 +90,10 @@ router.patch(
     const { rows } = await query(
       `UPDATE reviews
           SET status = $1,
-              approved_by = CASE WHEN $2 THEN $3 ELSE NULL END,
-              approved_at = CASE WHEN $2 THEN now() ELSE NULL END
+              approved_by = $2,
+              approved_at = $3
         WHERE id = $4 RETURNING *`,
-      [req.body.status, approved, req.user.id, req.params.id],
+      [req.body.status, approved ? req.user.id : null, approved ? new Date().toISOString() : null, req.params.id],
     );
     if (!rows[0]) throw notFound('Review not found');
     res.json({ review: rows[0] });
